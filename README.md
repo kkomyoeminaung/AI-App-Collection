@@ -50,7 +50,7 @@ You are free to share and adapt this work for any purpose, provided appropriate 
 
 **Myo Min Aung** – Independent Researcher, Yangon, Myanmar  
 - ORCID: 0009‑0000‑2837‑7852  
-- Email: myo.min.aung@prd‑theory.org  
+- Email: kkomyoeminaung@gmail.com
 - GitHub: [kkomyoeminaung](https://github.com/kkomyoeminaung)
 
 ## 📌 Citation
